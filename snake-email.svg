@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 870 95" width="870" height="95">
+  <defs>
+    <!-- Smooth, wide sine wave so big text stays upright and easy to read while slithering -->
+    <path id="snakeWave" d="M -880,54 Q -770,22 -660,54 T -440,54 T -220,54 T 0,54 T 220,54 T 440,54 T 660,54 T 880,54 T 1100,54 T 1320,54 T 1540,54" fill="none" />
+  </defs>
+
+  <!-- High-contrast dark terminal track so text is always readable -->
+  <rect x="1" y="1" width="868" height="93" rx="8" fill="#0c0c0c" stroke="#334155" stroke-width="1.5" />
+
+  <!-- Subtle wave guide track in the background -->
+  <use href="#snakeWave" stroke="#1e293b" stroke-width="3" stroke-dasharray="8 8" />
+
+  <!-- Large, crisp, unblurred slithering email -->
+  <text font-family="Consolas, &#39;Courier New&#39;, monospace" font-size="22" font-weight="bold" letter-spacing="0.5">
+    <textPath href="#snakeWave" startOffset="0%">
+      <tspan fill="#22c55e">🐍 PING MY SERVER: </tspan>
+      <tspan fill="#ffffff" text-decoration="underline">daulat.dev1249@gmail.com</tspan>
+      <tspan fill="#38bdf8"> [CLICK TO EMAIL] 🐍</tspan>
+      <animate attributeName="startOffset" from="0%" to="55%" dur="9s" repeatCount="indefinite" />
+    </textPath>
+  </text>
+</svg>

@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 870 230" width="870" height="230">
+  <style>
+    .bg { fill: #0c0c0c; stroke: #334155; stroke-width: 1.5; rx: 8px; }
+    .header { fill: #1e1e1e; rx: 8px; }
+    .header-bottom { fill: #1e1e1e; }
+    .title { font-family: Consolas, 'Courier New', monospace; font-size: 13px; fill: #94a3b8; }
+    .txt { font-family: Consolas, 'Courier New', monospace; font-size: 14.5px; }
+    .prompt { fill: #22c55e; font-weight: bold; }
+    .cmd { fill: #f8fafc; font-weight: bold; }
+    .flag { fill: #38bdf8; }
+    .tag { fill: #f59e0b; font-weight: bold; }
+    .hi { fill: #38bdf8; font-weight: bold; }
+    .ok { fill: #22c55e; font-weight: bold; }
+    
+    /* Pixel Square Animation */
+    .px {
+      fill: #1e293b;
+      animation: loadPixel 10s infinite;
+    }
+    @keyframes loadPixel {
+      0%, 4% { fill: #1e293b; }
+      8%, 90% { fill: #22c55e; }
+      95%, 100% { fill: #1e293b; }
+    }
+
+    /* Staggered delays so each pixel square loads one by one */
+    .p1  { animation-delay: 0.1s; } .p2  { animation-delay: 0.2s; }
+    .p3  { animation-delay: 0.3s; } .p4  { animation-delay: 0.4s; }
+    .p5  { animation-delay: 0.5s; } .p6  { animation-delay: 0.6s; }
+    .p7  { animation-delay: 0.7s; } .p8  { animation-delay: 0.8s; }
+    .p9  { animation-delay: 0.9s; } .p10 { animation-delay: 1.0s; }
+    .p11 { animation-delay: 1.1s; } .p12 { animation-delay: 1.2s; }
+    .p13 { animation-delay: 1.3s; } .p14 { animation-delay: 1.4s; }
+    .p15 { animation-delay: 1.5s; } .p16 { animation-delay: 1.6s; }
+    .p17 { animation-delay: 1.7s; } .p18 { animation-delay: 1.8s; }
+    .p19 { animation-delay: 1.9s; } .p20 { animation-delay: 2.0s; }
+
+    /* Terminal Lines appearing after pixels load */
+    .line1 { opacity: 0; animation: showLine 10s infinite 2.2s; }
+    .line2 { opacity: 0; animation: showLine 10s infinite 2.6s; }
+    .line3 { opacity: 0; animation: showLine 10s infinite 3.0s; }
+
+    @keyframes showLine {
+      0% { opacity: 0; transform: translateY(3px); }
+      5%, 85% { opacity: 1; transform: translateY(0); }
+      90%, 100% { opacity: 0; }
+    }
+
+    .cursor {
+      fill: #22c55e;
+      animation: blink 0.8s step-end infinite;
+    }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+
+  <!-- Terminal Window Frame -->
+  <rect class="bg" x="1" y="1" width="868" height="228" />
+  <rect class="header" x="2" y="2" width="866" height="32" />
+  <rect class="header-bottom" x="2" y="20" width="866" height="14" />
+  <line x1="1" y1="34" x2="869" y2="34" stroke="#334155" stroke-width="1" />
+
+  <!-- CMD Title Bar -->
+  <text x="16" y="22" class="title">▣ Administrator: Command Prompt - init_profile.exe</text>
+  <text x="795" y="22" class="title" fill="#64748b">-   □   ✕</text>
+
+  <!-- Command Prompt Input -->
+  <text x="20" y="62" class="txt">
+    <tspan class="prompt">C:\Users\daulat></tspan>
+    <tspan class="cmd"> init_profile.exe </tspan>
+    <tspan class="flag">--role="backend-engineer" --stack="spring-boot,k8s"</tspan>
+  </text>
+
+  <!-- Pixel-by-Pixel Loading Bar -->
+  <text x="20" y="94" class="txt" fill="#94a3b8">LOADING KERNEL:</text>
+  <g transform="translate(155, 81)">
+    <rect class="px p1" x="0" y="0" width="12" height="14" rx="2" />
+    <rect class="px p2" x="17" y="0" width="12" height="14" rx="2" />
+    <rect class="px p3" x="34" y="0" width="12" height="14" rx="2" />
+    <rect class="px p4" x="51" y="0" width="12" height="14" rx="2" />
+    <rect class="px p5" x="68" y="0" width="12" height="14" rx="2" />
+    <rect class="px p6" x="85" y="0" width="12" height="14" rx="2" />
+    <rect class="px p7" x="102" y="0" width="12" height="14" rx="2" />
+    <rect class="px p8" x="119" y="0" width="12" height="14" rx="2" />
+    <rect class="px p9" x="136" y="0" width="12" height="14" rx="2" />
+    <rect class="px p10" x="153" y="0" width="12" height="14" rx="2" />
+    <rect class="px p11" x="170" y="0" width="12" height="14" rx="2" />
+    <rect class="px p12" x="187" y="0" width="12" height="14" rx="2" />
+    <rect class="px p13" x="204" y="0" width="12" height="14" rx="2" />
+    <rect class="px p14" x="221" y="0" width="12" height="14" rx="2" />
+    <rect class="px p15" x="238" y="0" width="12" height="14" rx="2" />
+    <rect class="px p16" x="255" y="0" width="12" height="14" rx="2" />
+    <rect class="px p17" x="272" y="0" width="12" height="14" rx="2" />
+    <rect class="px p18" x="289" y="0" width="12" height="14" rx="2" />
+    <rect class="px p19" x="306" y="0" width="12" height="14" rx="2" />
+    <rect class="px p20" x="323" y="0" width="12" height="14" rx="2" />
+  </g>
+  <text x="505" y="94" class="txt ok line1">[100% READY]</text>
+
+  <!-- Loaded Output Lines -->
+  <text x="20" y="132" class="txt line1" fill="#f8fafc">
+    <tspan class="tag">[ARCH]</tspan> ➔ Backend Engineer building scalable systems with <tspan class="hi">Java</tspan>, <tspan class="hi">Spring Boot</tspan>, and <tspan class="hi">Kubernetes</tspan>.
+  </text>
+
+  <text x="20" y="162" class="txt line2" fill="#f8fafc">
+    <tspan class="tag">[PATH]</tspan> ➔ Transitioned from decoding patents to shipping <tspan class="hi">distributed microservices</tspan> and <tspan class="hi">Open Source</tspan>.
+  </text>
+
+  <text x="20" y="192" class="txt line3" fill="#f8fafc">
+    <tspan class="ok">[PING]</tspan> ➔ Status: <tspan class="ok">ONLINE</tspan> — Click the banner above to reach <tspan fill="#c084fc" font-weight="bold">daulat.dev1249@gmail.com</tspan>
+  </text>
+  <rect class="cursor line3" x="780" y="178" width="9" height="16" />
+</svg>
