@@ -5,12 +5,12 @@
   <img src="./snake-email.svg" width="870" alt="Ping my server: daulat.dev1249@gmail.com" />
 </a>
 
-<br>
+<br><br>
 
 <!-- Animated CMD Terminal Intro with Pixel Square Loader -->
 <img src="./cmd-intro.svg" width="870" alt="daulat@github ~ $ ./init_profile.sh" />
 
-<br><br>
+<br>
 
 <h3><code>daulat@github ~ $ whoami</code></h3>
 <table>
