@@ -1,8 +1,8 @@
 <div align="center">
 
 <!-- Clickable Slithering Snake Email -->
-<a href="mailto:daulat.dev1249@gmail.com">
-  <img src="./snake-email.svg" width="870" alt="Ping my server: daulat.dev1249@gmail.com" />
+<a href="mailto:daulat.singh1209@gmail.com">
+  <img src="./snake-email.svg" width="870" alt="Ping my server: daulat.singh1209@gmail.com" />
 </a>
 
 <br><br>
